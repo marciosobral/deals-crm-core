@@ -5,7 +5,7 @@ import {
   hasPermission,
   OpenDealStatus,
   type User,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { DateTime, Effect, Option } from "effect"
 import type { SqlError } from "effect/sql"
 import { formatBrl, formatMinute } from "#src/assistant/format.ts"

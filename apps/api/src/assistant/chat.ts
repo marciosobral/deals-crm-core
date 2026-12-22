@@ -7,7 +7,7 @@ import {
   type SendAssistantMessagePayload,
   truncate,
   type User,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Context, DateTime, Effect, Layer, Option, Schema } from "effect"
 import type { SqlError } from "effect/sql"
 import { businessTime } from "#src/platform/time.ts"

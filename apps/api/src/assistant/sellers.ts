@@ -1,4 +1,4 @@
-import type { Seller } from "@crm/contract"
+import type { Seller } from "@deals-crm-core/contract"
 
 export type SellerMatch =
   | { readonly _tag: "Found"; readonly id: string }

@@ -1,4 +1,4 @@
-import type { AssistantLink } from "@crm/contract"
+import type { AssistantLink } from "@deals-crm-core/contract"
 import { Schema } from "effect"
 import { foreignWords, portugueseWords } from "./language-words.ts"
 import { type LinkCollector, resolveLinks } from "./links.ts"

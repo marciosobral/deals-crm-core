@@ -1,5 +1,9 @@
-import type { AssistantConversation, AssistantMessage, AssistantToolName } from "@crm/contract"
-import { conversationTitleMaxLength, truncate } from "@crm/contract"
+import type {
+  AssistantConversation,
+  AssistantMessage,
+  AssistantToolName,
+} from "@deals-crm-core/contract"
+import { conversationTitleMaxLength, truncate } from "@deals-crm-core/contract"
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 import { useRouter } from "@tanstack/react-router"
 import { useState } from "react"

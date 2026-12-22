@@ -1,4 +1,4 @@
-import { hasPermission, type User } from "@crm/contract"
+import { hasPermission, type User } from "@deals-crm-core/contract"
 
 export const dealScopeOf = (user: User): { readonly sellerId?: string } =>
   hasPermission(user, "deal.see_all") ? {} : { sellerId: user.id }

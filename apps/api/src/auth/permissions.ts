@@ -1,4 +1,4 @@
-import { CurrentUser, hasPermission, type Permission } from "@crm/contract"
+import { CurrentUser, hasPermission, type Permission } from "@deals-crm-core/contract"
 import { Effect } from "effect"
 import { HttpApiError } from "effect/http-api"
 

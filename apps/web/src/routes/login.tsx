@@ -1,4 +1,4 @@
-import { InvalidCredentials, TooManyLoginAttempts } from "@crm/contract"
+import { InvalidCredentials, TooManyLoginAttempts } from "@deals-crm-core/contract"
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 import { createFileRoute, redirect, useRouter } from "@tanstack/react-router"
 import { TriangleAlert } from "lucide-react"

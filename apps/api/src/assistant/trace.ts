@@ -5,7 +5,7 @@ import {
   dealStatusLabels,
   idleDaysPhrase,
   valueRangePhrase,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Schema } from "effect"
 import { formatBrlShort } from "./format.ts"
 

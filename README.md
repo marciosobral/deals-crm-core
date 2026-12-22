@@ -1,18 +1,18 @@
-# crm-core
+# deals-crm-core
 
 A CRM built as an end-to-end TypeScript monorepo, with [Effect](https://effect.website/) powering the backend and the API contract.
 
 ## Stack
 
-| Layer        | Technology                                                                          |
-| ------------ | ----------------------------------------------------------------------------------- |
-| Monorepo     | pnpm workspaces, Turborepo, Biome                                                   |
-| API contract | `@crm/contract`: Effect `HttpApi` + `Schema`, shared by the API and the web app     |
-| API          | Effect v4 (`HttpApiBuilder`, Layers/Services, `Config`) on `@effect/platform-node`  |
-| Database     | PostgreSQL 18 via `@effect/sql-pg`; in-process PGlite via `@effect/sql-pglite`      |
-| Web          | React 19 SPA with Vite, TanStack Router (file-based), TanStack Query, Tailwind v4   |
-| Tests        | Vitest + `@effect/vitest` (API), Playwright (web end to end)                        |
-| Deploy       | API on Render (Docker), database on Neon, SPA on Cloudflare Workers (static assets) |
+| Layer        | Technology                                                                                 |
+| ------------ | ------------------------------------------------------------------------------------------ |
+| Monorepo     | pnpm workspaces, Turborepo, Biome                                                          |
+| API contract | `@deals-crm-core/contract`: Effect `HttpApi` + `Schema`, shared by the API and the web app |
+| API          | Effect v4 (`HttpApiBuilder`, Layers/Services, `Config`) on `@effect/platform-node`         |
+| Database     | PostgreSQL 18 via `@effect/sql-pg`; in-process PGlite via `@effect/sql-pglite`             |
+| Web          | React 19 SPA with Vite, TanStack Router (file-based), TanStack Query, Tailwind v4          |
+| Tests        | Vitest + `@effect/vitest` (API), Playwright (web end to end)                               |
+| Deploy       | API on Render (Docker), database on Neon, SPA on Cloudflare Workers (static assets)        |
 
 ## Structure
 
@@ -55,15 +55,15 @@ pnpm dev
 
 ### Scripts
 
-| Command                                 | What it does                                                                                                                                                                                              |
-| --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm dev`                              | API (watch mode) + web (Vite)                                                                                                                                                                             |
-| `pnpm build`                            | production build of the web app; fails if `VITE_API_URL` is missing, so keep `apps/web/.env` from the setup above                                                                                         |
-| `pnpm typecheck`                        | `tsc` across all packages                                                                                                                                                                                 |
-| `pnpm test`                             | API tests (Vitest, in-memory PGlite)                                                                                                                                                                      |
-| `pnpm test:e2e`                         | web end-to-end tests (Playwright, Chromium) against an isolated API and web server on ports 3101/5174; run `pnpm --filter @crm/web exec playwright install chromium` once                                 |
-| `pnpm lint` / `pnpm lint:fix`           | Biome                                                                                                                                                                                                     |
-| `pnpm --filter @crm/api eval:assistant` | runs the assistant chat questions (data tools, how-to, unsupported, refusals) through the real model against a seeded in-memory database and prints a pass/fail table; needs `AI_API_KEY`, not part of CI |
+| Command                                            | What it does                                                                                                                                                                                              |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`                                         | API (watch mode) + web (Vite)                                                                                                                                                                             |
+| `pnpm build`                                       | production build of the web app; fails if `VITE_API_URL` is missing, so keep `apps/web/.env` from the setup above                                                                                         |
+| `pnpm typecheck`                                   | `tsc` across all packages                                                                                                                                                                                 |
+| `pnpm test`                                        | API tests (Vitest, in-memory PGlite)                                                                                                                                                                      |
+| `pnpm test:e2e`                                    | web end-to-end tests (Playwright, Chromium) against an isolated API and web server on ports 3101/5174; run `pnpm --filter @deals-crm-core/web exec playwright install chromium` once                      |
+| `pnpm lint` / `pnpm lint:fix`                      | Biome                                                                                                                                                                                                     |
+| `pnpm --filter @deals-crm-core/api eval:assistant` | runs the assistant chat questions (data tools, how-to, unsupported, refusals) through the real model against a seeded in-memory database and prints a pass/fail table; needs `AI_API_KEY`, not part of CI |
 
 ### Environment variables
 
@@ -135,13 +135,13 @@ Why each main tool was picked over the usual alternatives.
 
 ## Deploy
 
-| Part     | Service                                  | Project        | Config                                           |
-| -------- | ---------------------------------------- | -------------- | ------------------------------------------------ |
-| API      | Render (free, Docker)                    | `crm-core-api` | `render.yaml` (Blueprint), `apps/api/Dockerfile` |
-| Database | Neon (free, Postgres 18)                 | `crm-core-db`  | `DATABASE_URL` on Render                         |
-| Web      | Cloudflare Workers (free, static assets) | `crm-core-web` | `apps/web/wrangler.jsonc`                        |
+| Part     | Service                                  | Project              | Config                                           |
+| -------- | ---------------------------------------- | -------------------- | ------------------------------------------------ |
+| API      | Render (free, Docker)                    | `deals-crm-core-api` | `render.yaml` (Blueprint), `apps/api/Dockerfile` |
+| Database | Neon (free, Postgres 18)                 | `crm-core-db`        | `DATABASE_URL` on Render                         |
+| Web      | Cloudflare Workers (free, static assets) | `deals-crm-core-web` | `apps/web/wrangler.jsonc`                        |
 
-The web app is served from `crm-core.marciosobral.com` and the API from `crm-core-api.marciosobral.com`. Since both are on the same site, session cookies work without relying on third-party cookies.
+The web app is served from `deals-crm.marciosobral.com` and the API from `deals-crm-api.marciosobral.com`. Since both are on the same site, session cookies work without relying on third-party cookies.
 
 Render's free instance sleeps after 15 minutes without traffic, so **the first request after that can take about a minute**.
 
@@ -150,6 +150,6 @@ Deploys run from the `deploy` job in `.github/workflows/ci.yml` on every push to
 | Name                    | Kind     | Value                                             |
 | ----------------------- | -------- | ------------------------------------------------- |
 | `RENDER_API_KEY`        | Secret   | Render API key                                    |
-| `RENDER_SERVICE_ID`     | Variable | ID of `crm-core-api` (`srv-...`)                  |
+| `RENDER_SERVICE_ID`     | Variable | ID of `deals-crm-core-api` (`srv-...`)            |
 | `CLOUDFLARE_API_TOKEN`  | Secret   | Token with the "Edit Cloudflare Workers" template |
 | `CLOUDFLARE_ACCOUNT_ID` | Variable | Cloudflare account ID                             |

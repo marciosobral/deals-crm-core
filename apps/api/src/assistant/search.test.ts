@@ -1,4 +1,4 @@
-import { Seller } from "@crm/contract"
+import { Seller } from "@deals-crm-core/contract"
 import { Effect } from "effect"
 import { expect, it } from "vitest"
 import {

@@ -1,4 +1,4 @@
-import { DealStatus, Lead, LeadLastActivity, LeadSource, Seller } from "@crm/contract"
+import { DealStatus, Lead, LeadLastActivity, LeadSource, Seller } from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option, Schema } from "effect"
 import { SqlClient, type SqlError, SqlSchema } from "effect/sql"
 import { dieOnMissingRow, dieOnSchemaError, escapeLikePattern } from "#src/platform/sql.ts"

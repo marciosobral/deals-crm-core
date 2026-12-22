@@ -1,4 +1,4 @@
-import { assistantMessageMaxLength } from "@crm/contract"
+import { assistantMessageMaxLength } from "@deals-crm-core/contract"
 import { ArrowUp } from "lucide-react"
 import { type KeyboardEvent, useEffect, useRef } from "react"
 

@@ -1,4 +1,4 @@
-import { hasPermission, OpenDealStatus, type User } from "@crm/contract"
+import { hasPermission, OpenDealStatus, type User } from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option, Random } from "effect"
 import type { SqlError } from "effect/sql"
 import { dealScopeOf, leadScopeOf } from "#src/auth/scope.ts"

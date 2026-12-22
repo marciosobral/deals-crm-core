@@ -9,7 +9,7 @@ import {
   LostReason,
   OpenDealStatus,
   Seller,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Context, DateTime, Effect, Layer, Option, Schema } from "effect"
 import { SqlClient, type SqlError, SqlSchema, type Statement } from "effect/sql"
 import { dieOnMissingRow, dieOnSchemaError, escapeLikePattern } from "#src/platform/sql.ts"

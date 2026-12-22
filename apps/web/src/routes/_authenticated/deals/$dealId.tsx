@@ -1,4 +1,4 @@
-import { hasPermission, isClosedStatus } from "@crm/contract"
+import { hasPermission, isClosedStatus } from "@deals-crm-core/contract"
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query"
 import { createFileRoute, Link } from "@tanstack/react-router"
 import { Schema } from "effect"

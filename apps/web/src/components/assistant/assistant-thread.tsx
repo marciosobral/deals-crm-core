@@ -1,4 +1,4 @@
-import type { AssistantLink, AssistantMessage } from "@crm/contract"
+import type { AssistantLink, AssistantMessage } from "@deals-crm-core/contract"
 import { ArrowUpRight } from "lucide-react"
 import type { ReactNode } from "react"
 import { cn } from "#src/lib/cn.ts"

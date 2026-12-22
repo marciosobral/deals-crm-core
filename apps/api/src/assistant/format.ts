@@ -1,4 +1,4 @@
-import { formatCents, formatDealValue } from "@crm/contract"
+import { formatCents, formatDealValue } from "@deals-crm-core/contract"
 import { DateTime } from "effect"
 
 // Intl separates "R$" from the number with a no-break space; the model copies plain spaces.

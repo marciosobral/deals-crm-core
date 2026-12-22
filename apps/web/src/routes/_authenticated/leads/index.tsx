@@ -1,4 +1,4 @@
-import { DealStatus, dealStatusLabels, hasPermission } from "@crm/contract"
+import { DealStatus, dealStatusLabels, hasPermission } from "@deals-crm-core/contract"
 import { keepPreviousData, useQuery, useSuspenseQuery } from "@tanstack/react-query"
 import { createFileRoute, Link, redirect } from "@tanstack/react-router"
 import { Option, Schema } from "effect"

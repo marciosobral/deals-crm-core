@@ -1,4 +1,4 @@
-import { hasPermission, type User } from "@crm/contract"
+import { hasPermission, type User } from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option, Schema } from "effect"
 import { LanguageModel, type Toolkit } from "effect/ai"
 import { ChatAnswer } from "#src/assistant/answer.ts"

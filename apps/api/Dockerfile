@@ -5,7 +5,7 @@ RUN corepack enable
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
 COPY packages/contract/package.json packages/contract/
 COPY apps/api/package.json apps/api/
-RUN pnpm install --frozen-lockfile --prod --filter @crm/api...
+RUN pnpm install --frozen-lockfile --prod --filter @deals-crm-core/api...
 
 COPY packages/contract/src packages/contract/src
 COPY apps/api/src apps/api/src

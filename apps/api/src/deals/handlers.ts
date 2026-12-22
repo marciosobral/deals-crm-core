@@ -8,7 +8,7 @@ import {
   InvalidDealSeller,
   isClosedStatus,
   type User,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Effect, Option } from "effect"
 import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { Assistant } from "#src/assistant/service.ts"

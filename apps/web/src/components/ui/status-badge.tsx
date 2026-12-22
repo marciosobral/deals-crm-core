@@ -1,4 +1,4 @@
-import { type DealStatus, dealStatusLabels } from "@crm/contract"
+import { type DealStatus, dealStatusLabels } from "@deals-crm-core/contract"
 import { cn } from "#src/lib/cn.ts"
 import { dealStatusDotClasses, dealStatusTextClasses } from "#src/lib/labels.ts"
 

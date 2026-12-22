@@ -1,4 +1,4 @@
-import { businessTimeZone, Deal, DealActivity } from "@crm/contract"
+import { businessTimeZone, Deal, DealActivity } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { DateTime, Schema } from "effect"
 import { nextStepPrompt } from "./prompt.ts"

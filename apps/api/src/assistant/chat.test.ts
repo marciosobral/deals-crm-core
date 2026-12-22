@@ -1,4 +1,4 @@
-import { AssistantRateLimited } from "@crm/contract"
+import { AssistantRateLimited } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Schema } from "effect"
 import { aiUsageRows } from "#src/testing/ai-usage.ts"

@@ -1,4 +1,4 @@
-import type { AssistantConversationSummary } from "@crm/contract"
+import type { AssistantConversationSummary } from "@deals-crm-core/contract"
 import type { ReactNode } from "react"
 import { cn } from "#src/lib/cn.ts"
 import { formatRelative } from "#src/lib/format.ts"

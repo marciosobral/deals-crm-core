@@ -1,4 +1,4 @@
-import type { DealStatus, OpenDealStatus } from "@crm/contract"
+import type { DealStatus, OpenDealStatus } from "@deals-crm-core/contract"
 
 export type BoardColumn = {
   status: DealStatus

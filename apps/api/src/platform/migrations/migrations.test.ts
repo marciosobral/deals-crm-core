@@ -1,4 +1,4 @@
-import { Role } from "@crm/contract"
+import { Role } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Redacted, Schema } from "effect"
 import { SqlClient } from "effect/sql"

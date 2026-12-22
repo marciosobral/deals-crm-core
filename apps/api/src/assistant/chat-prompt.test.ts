@@ -1,4 +1,4 @@
-import { businessTimeZone } from "@crm/contract"
+import { businessTimeZone } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { DateTime } from "effect"
 import { chatPrompt } from "./chat-prompt.ts"

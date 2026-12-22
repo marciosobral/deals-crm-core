@@ -1,6 +1,12 @@
 import { monitorForElements } from "@atlaskit/pragmatic-drag-and-drop/element/adapter"
 import { autoScrollForElements } from "@atlaskit/pragmatic-drag-and-drop-auto-scroll/element"
-import { Deal, DealClosed, dealStatusLabels, hasPermission, OpenDealStatus } from "@crm/contract"
+import {
+  Deal,
+  DealClosed,
+  dealStatusLabels,
+  hasPermission,
+  OpenDealStatus,
+} from "@deals-crm-core/contract"
 import {
   keepPreviousData,
   useMutation,

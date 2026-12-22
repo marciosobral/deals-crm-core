@@ -1,4 +1,4 @@
-import type { DealStatus, LeadSource } from "@crm/contract"
+import type { DealStatus, LeadSource } from "@deals-crm-core/contract"
 
 export const sourceLabels: Record<LeadSource, string> = {
   WEBSITE: "Site",

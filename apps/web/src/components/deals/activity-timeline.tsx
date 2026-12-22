@@ -1,4 +1,4 @@
-import { type DealActivity, describeDealActivity } from "@crm/contract"
+import { type DealActivity, describeDealActivity } from "@deals-crm-core/contract"
 import { DateTime } from "effect"
 import { Activity, MessageSquare } from "lucide-react"
 import type { ReactNode } from "react"

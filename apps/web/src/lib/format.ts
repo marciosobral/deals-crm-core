@@ -1,4 +1,4 @@
-import { businessTimeZone, formatBrDate } from "@crm/contract"
+import { businessTimeZone, formatBrDate } from "@deals-crm-core/contract"
 import type { DateTime } from "effect"
 
 // Typing fills the value from the right, like a cash register: "8", "89", "890" -> R$ 0,08, R$ 0,89, R$ 8,90.

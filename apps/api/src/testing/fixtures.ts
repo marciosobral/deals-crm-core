@@ -7,7 +7,7 @@ import {
   type Role,
   rolePermissions,
   User,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { DateTime, Effect, Layer, Schema } from "effect"
 import { SqlClient } from "effect/sql"
 import { DealsRepositoryLive } from "#src/deals/repository.ts"

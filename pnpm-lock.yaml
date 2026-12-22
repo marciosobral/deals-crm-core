@@ -50,7 +50,7 @@ importers:
 
   apps/api:
     dependencies:
-      '@crm/contract':
+      '@deals-crm-core/contract':
         specifier: workspace:*
         version: link:../../packages/contract
       '@effect/ai-openai':
@@ -90,7 +90,7 @@ importers:
       '@atlaskit/pragmatic-drag-and-drop-auto-scroll':
         specifier: 3.2.1
         version: 3.2.1
-      '@crm/contract':
+      '@deals-crm-core/contract':
         specifier: workspace:*
         version: link:../../packages/contract
       '@fontsource/big-shoulders-display':

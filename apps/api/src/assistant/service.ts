@@ -5,7 +5,7 @@ import {
   type Deal,
   type DealActivity,
   DealNextStep,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Context, type DateTime, Duration, Effect, Layer, Result, Schema } from "effect"
 import { AiError, LanguageModel, Prompt, type Response } from "effect/ai"
 import { RateLimiter } from "effect/persistence"

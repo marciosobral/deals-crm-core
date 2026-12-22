@@ -1,4 +1,4 @@
-import { dealStatusLabels, OpenDealStatus } from "@crm/contract"
+import { dealStatusLabels, OpenDealStatus } from "@deals-crm-core/contract"
 import { Link } from "@tanstack/react-router"
 import { ArrowRightLeft } from "lucide-react"
 import { useEffect, useId, useRef, useState } from "react"

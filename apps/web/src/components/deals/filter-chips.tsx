@@ -4,7 +4,7 @@ import {
   dealStatusLabels,
   idleDaysPhrase,
   valueRangePhrase,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { X } from "lucide-react"
 import { formatDate } from "#src/lib/format.ts"
 

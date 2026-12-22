@@ -5,7 +5,7 @@ import {
   formatDealValue,
   LostReason,
   lostReasonLabels,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Result, Schema, SchemaIssue } from "effect"
 import { X } from "lucide-react"
 import { type FormEvent, type MouseEvent, useState } from "react"

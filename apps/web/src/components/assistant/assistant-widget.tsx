@@ -1,4 +1,4 @@
-import { type AssistantLink, hasPermission } from "@crm/contract"
+import { type AssistantLink, hasPermission } from "@deals-crm-core/contract"
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query"
 import { useNavigate, useRouterState } from "@tanstack/react-router"
 import { HttpApiError } from "effect/http-api"

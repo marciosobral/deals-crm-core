@@ -1,4 +1,4 @@
-import { CrmApi, HealthStatus } from "@crm/contract"
+import { CrmApi, HealthStatus } from "@deals-crm-core/contract"
 import { NodeHttpServer } from "@effect/platform-node"
 import { expect, it } from "@effect/vitest"
 import { Effect, Layer } from "effect"

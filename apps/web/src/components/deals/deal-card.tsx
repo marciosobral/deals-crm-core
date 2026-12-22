@@ -1,5 +1,5 @@
 import { draggable } from "@atlaskit/pragmatic-drag-and-drop/element/adapter"
-import { type Deal, formatDealValue, OpenDealStatus } from "@crm/contract"
+import { type Deal, formatDealValue, OpenDealStatus } from "@deals-crm-core/contract"
 import { Link } from "@tanstack/react-router"
 import { Option, Schema } from "effect"
 import { useEffect, useRef, useState } from "react"

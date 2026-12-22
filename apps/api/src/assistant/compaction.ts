@@ -1,4 +1,4 @@
-import type { AssistantMessage } from "@crm/contract"
+import type { AssistantMessage } from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option, Predicate, Schema } from "effect"
 import type { Prompt } from "effect/ai"
 import { ConversationsRepository } from "./conversations.ts"

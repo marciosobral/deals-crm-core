@@ -1,4 +1,4 @@
-import type { AssistantScreen } from "@crm/contract"
+import type { AssistantScreen } from "@deals-crm-core/contract"
 
 export const screenLabels: Record<AssistantScreen, string> = {
   NEW_LEAD: "Novo lead",

@@ -1,4 +1,4 @@
-import type { User } from "@crm/contract"
+import type { User } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Layer, Random } from "effect"
 import { TestClock } from "effect/testing"

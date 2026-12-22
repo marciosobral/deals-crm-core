@@ -5,7 +5,7 @@ import {
   InvalidDealLead,
   InvalidDealSeller,
   OpenDealStatus,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import {
   keepPreviousData,
   useMutation,

@@ -4,7 +4,7 @@ import {
   isClosedStatus,
   type Lead,
   lostReasonLabels,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { StatusBadge } from "#src/components/ui/status-badge.tsx"
 import { formatDate } from "#src/lib/format.ts"
 

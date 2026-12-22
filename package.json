@@ -1,5 +1,5 @@
 {
-  "name": "crm-core",
+  "name": "deals-crm-core",
   "private": true,
   "type": "module",
   "scripts": {
@@ -7,7 +7,7 @@
     "build": "turbo run build",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
-    "test:e2e": "pnpm --filter @crm/web test:e2e",
+    "test:e2e": "pnpm --filter @deals-crm-core/web test:e2e",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write ."

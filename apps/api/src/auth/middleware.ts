@@ -1,4 +1,4 @@
-import { Authorization, CurrentUser } from "@crm/contract"
+import { Authorization, CurrentUser } from "@deals-crm-core/contract"
 import { Effect, Layer, Option, Redacted } from "effect"
 import { HttpApiError } from "effect/http-api"
 import { failUnavailable } from "#src/platform/http.ts"
