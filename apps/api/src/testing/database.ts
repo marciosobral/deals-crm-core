@@ -1,6 +1,6 @@
 import { PgliteClient } from "@effect/sql-pglite"
 import { ConfigProvider, Effect, Layer, Schema } from "effect"
-import type { SqlClient } from "effect/unstable/sql"
+import type { SqlClient } from "effect/sql"
 import { PgliteUtcSession } from "#src/platform/db.ts"
 import { MigrationsLive } from "#src/platform/migrations/index.ts"
 

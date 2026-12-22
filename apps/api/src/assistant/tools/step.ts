@@ -1,6 +1,6 @@
 import { hasPermission, type User } from "@crm/contract"
 import { Context, Effect, Layer, Option, Schema } from "effect"
-import { LanguageModel, type Toolkit } from "effect/unstable/ai"
+import { LanguageModel, type Toolkit } from "effect/ai"
 import { ChatAnswer } from "#src/assistant/answer.ts"
 import type { LinkCollector } from "#src/assistant/links.ts"
 import type { ChatStep, ChatStepResult } from "#src/assistant/service.ts"

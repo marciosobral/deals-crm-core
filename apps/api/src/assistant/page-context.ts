@@ -12,7 +12,7 @@ import {
   valueRangePhrase,
 } from "@crm/contract"
 import { Context, Effect, Layer, Option } from "effect"
-import type { SqlError } from "effect/unstable/sql"
+import type { SqlError } from "effect/sql"
 import { dealScopeOf } from "#src/auth/scope.ts"
 import { DealsRepository } from "#src/deals/repository.ts"
 import { SellersRepository } from "#src/sellers/repository.ts"

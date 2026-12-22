@@ -1,6 +1,6 @@
 import { Effect } from "effect"
-import { HttpApiError } from "effect/unstable/httpapi"
-import type { SqlError } from "effect/unstable/sql"
+import { HttpApiError } from "effect/http-api"
+import type { SqlError } from "effect/sql"
 
 // Only the reason tag is logged: the driver message and cause can carry row values (emails, names).
 export const logSqlFailure = (error: SqlError.SqlError) =>

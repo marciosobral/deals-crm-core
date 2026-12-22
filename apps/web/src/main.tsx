@@ -1,6 +1,6 @@
 import { MutationCache, QueryCache, QueryClient, QueryClientProvider } from "@tanstack/react-query"
 import { createRouter, RouterProvider } from "@tanstack/react-router"
-import { HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiError } from "effect/http-api"
 import { StrictMode } from "react"
 import { createRoot } from "react-dom/client"
 import { ErrorScreen, PendingScreen } from "./components/layout/status-screen.tsx"

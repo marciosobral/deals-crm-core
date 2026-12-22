@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient, useSuspenseQuery } from "@tanstack/react-query"
 import { createFileRoute, Outlet, redirect, useRouter } from "@tanstack/react-router"
-import { HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiError } from "effect/http-api"
 import { useState } from "react"
 import { AssistantWidget } from "#src/components/assistant/assistant-widget.tsx"
 import { AppShell } from "#src/components/layout/app-shell.tsx"

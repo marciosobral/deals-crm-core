@@ -1,5 +1,5 @@
 import { Layer } from "effect"
-import { RateLimiter } from "effect/unstable/persistence"
+import { RateLimiter } from "effect/persistence"
 import { AssistantChatLive } from "./chat.ts"
 import { CompactionLive } from "./compaction.ts"
 import { ConversationsRepositoryLive } from "./conversations.ts"

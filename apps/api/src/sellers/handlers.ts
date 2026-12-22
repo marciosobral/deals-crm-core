@@ -1,6 +1,6 @@
 import { CrmApi, CurrentUser, hasPermission } from "@crm/contract"
 import { Effect } from "effect"
-import { HttpApiBuilder, HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { failUnavailable } from "#src/platform/http.ts"
 import { SellersRepository } from "./repository.ts"
 

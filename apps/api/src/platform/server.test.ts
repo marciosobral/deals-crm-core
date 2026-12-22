@@ -1,7 +1,7 @@
 import { NodeHttpServer } from "@effect/platform-node"
 import { expect, it } from "@effect/vitest"
 import { Effect, Layer } from "effect"
-import { HttpClient, HttpClientRequest, HttpRouter } from "effect/unstable/http"
+import { HttpClient, HttpClientRequest, HttpRouter } from "effect/http"
 import { UnconfiguredLanguageModel } from "#src/assistant/provider.ts"
 import { demoPassword, seededEmails, TestDatabase } from "#src/testing/database.ts"
 import { makeTestApi, sessionCookieOf } from "#src/testing/http.ts"

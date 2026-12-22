@@ -1,5 +1,5 @@
 import { Effect, Layer, Stream } from "effect"
-import { AiError, LanguageModel, type Prompt } from "effect/unstable/ai"
+import { AiError, LanguageModel, type Prompt } from "effect/ai"
 
 export interface Usage {
   readonly input?: number

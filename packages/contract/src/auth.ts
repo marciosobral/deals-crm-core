@@ -5,7 +5,7 @@ import {
   HttpApiGroup,
   HttpApiMiddleware,
   HttpApiSecurity,
-} from "effect/unstable/httpapi"
+} from "effect/http-api"
 import { Permission, Role } from "./permissions.ts"
 
 export class User extends Schema.Class<User>("User")({

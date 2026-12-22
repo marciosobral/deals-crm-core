@@ -7,8 +7,8 @@ import {
   DealNextStep,
 } from "@crm/contract"
 import { Context, type DateTime, Duration, Effect, Layer, Result, Schema } from "effect"
-import { AiError, LanguageModel, Prompt, type Response } from "effect/unstable/ai"
-import { RateLimiter } from "effect/unstable/persistence"
+import { AiError, LanguageModel, Prompt, type Response } from "effect/ai"
+import { RateLimiter } from "effect/persistence"
 import { AssistantConfig } from "#src/platform/config.ts"
 import type { ChatAnswer } from "./answer.ts"
 import { type AiFeature, assistantFeatures } from "./features.ts"

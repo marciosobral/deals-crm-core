@@ -1,6 +1,6 @@
 import { CrmApi, CurrentUser, hasPermission, InvalidLeadSeller } from "@crm/contract"
 import { Effect } from "effect"
-import { HttpApiBuilder, HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { requirePermission } from "#src/auth/permissions.ts"
 import { activityScopeOf, leadScopeOf } from "#src/auth/scope.ts"
 import { failUnavailable, nullIfBlank } from "#src/platform/http.ts"

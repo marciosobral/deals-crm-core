@@ -8,7 +8,7 @@ import {
 } from "@crm/contract"
 import { NodeRuntime } from "@effect/platform-node"
 import { Console, DateTime, Effect, Layer, Option, Schema } from "effect"
-import type { SqlClient } from "effect/unstable/sql"
+import type { SqlClient } from "effect/sql"
 import { AssistantConfig } from "#src/platform/config.ts"
 import { businessTime } from "#src/platform/time.ts"
 import { demoPassword, seededEmails, seededUserIds, sellerPassword } from "#src/testing/database.ts"

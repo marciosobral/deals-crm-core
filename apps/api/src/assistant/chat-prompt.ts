@@ -1,6 +1,6 @@
 import { dealStatusLabels, roleLabels, type User, weekdayOf } from "@crm/contract"
 import { DateTime } from "effect"
-import type { Prompt } from "effect/unstable/ai"
+import type { Prompt } from "effect/ai"
 import type { ContextMessage } from "./conversations.ts"
 import { formatMinute } from "./format.ts"
 import { crmGuide, notSupported } from "./guide.ts"

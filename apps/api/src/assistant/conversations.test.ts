@@ -5,7 +5,7 @@ import {
 } from "@crm/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Layer, Option, Schema } from "effect"
-import { SqlClient } from "effect/unstable/sql"
+import { SqlClient } from "effect/sql"
 import { seededEmails, seededUserIds, sellerPassword } from "#src/testing/database.ts"
 import { getAs } from "#src/testing/fixtures.ts"
 import { jsonOf, loginAs, makeTestApi } from "#src/testing/http.ts"

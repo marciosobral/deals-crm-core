@@ -3,15 +3,16 @@ packages:
   - "packages/*"
 
 catalog:
-  effect: 4.0.0-rc.117
-  "@effect/platform-node": 4.0.0-rc.117
-  "@effect/sql-pg": 4.0.0-rc.117
-  "@effect/sql-pglite": 4.0.0-rc.117
-  "@effect/vitest": 4.0.0-rc.117
-  "@effect/ai-openai": 4.0.0-rc.117
+  effect: 4.1.7
+  "@effect/platform-node": 4.1.7
+  "@effect/sql-pg": 4.1.7
+  "@effect/sql-pglite": 4.1.7
+  "@effect/vitest": 4.1.7
+  "@effect/ai-openai": 4.1.7
   typescript: 7.0.2
 
 overrides:
   "undici@<7.29.1": "^7.29.1"
   sharp@<0.35.5: "0.35.5"
   source-map-js@<1.2.2: "1.2.2"
+  "ws@>=8.0.0 <8.23.0": "^8.23.0"

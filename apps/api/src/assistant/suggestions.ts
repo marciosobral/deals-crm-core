@@ -1,6 +1,6 @@
 import { hasPermission, OpenDealStatus, type User } from "@crm/contract"
 import { Context, Effect, Layer, Option, Random } from "effect"
-import type { SqlError } from "effect/unstable/sql"
+import type { SqlError } from "effect/sql"
 import { dealScopeOf, leadScopeOf } from "#src/auth/scope.ts"
 import { DealsRepository } from "#src/deals/repository.ts"
 import { LeadsRepository } from "#src/leads/repository.ts"

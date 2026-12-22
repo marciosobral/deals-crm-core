@@ -1,6 +1,6 @@
 import { isIP } from "node:net"
 import { Option } from "effect"
-import type { HttpServerRequest } from "effect/unstable/http"
+import type { HttpServerRequest } from "effect/http"
 
 const unknownClient = "unknown"
 

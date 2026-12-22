@@ -1,6 +1,6 @@
 import { expect, it } from "@effect/vitest"
 import { Option } from "effect"
-import { HttpServerRequest } from "effect/unstable/http"
+import { HttpServerRequest } from "effect/http"
 import { clientIpOf } from "./client-ip.ts"
 
 const requestWith = (headers: Record<string, string>, remoteAddress?: string) => {

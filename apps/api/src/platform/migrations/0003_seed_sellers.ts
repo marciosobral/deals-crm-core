@@ -1,16 +1,16 @@
-import { Effect } from "effect"
-import { SqlClient } from "effect/unstable/sql"
+import { Array as Arr, Effect } from "effect"
+import { SqlClient } from "effect/sql"
 import { hashPassword } from "#src/auth/password.ts"
 import { SeedConfig } from "#src/platform/config.ts"
 
 export default Effect.gen(function* () {
   const sql = yield* SqlClient.SqlClient
   const { demoPassword, sellerPassword } = yield* SeedConfig
-  const sellers = [
+  const sellers = Arr.make(
     { name: "Conta Demo", email: "demo@crm-core.dev", password: demoPassword },
     { name: "Ana Souza", email: "ana.souza@crm-core.dev", password: sellerPassword },
     { name: "Bruno Lima", email: "bruno.lima@crm-core.dev", password: sellerPassword },
-  ]
+  )
   const rows = yield* Effect.forEach(sellers, ({ name, email, password }) =>
     Effect.map(hashPassword(password), (passwordHash) => ({
       name,

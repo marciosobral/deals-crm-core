@@ -1,5 +1,5 @@
 import { Effect } from "effect"
-import { SqlClient } from "effect/unstable/sql"
+import { SqlClient } from "effect/sql"
 
 // Deals that predate the activity tables get the events their columns prove: creation, the seller (fixed since creation) and the closing.
 // Closing never stored who closed a deal, so those events credit its creator.

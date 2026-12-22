@@ -1,6 +1,6 @@
 import { Authorization, CurrentUser } from "@crm/contract"
 import { Effect, Layer, Option, Redacted } from "effect"
-import { HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiError } from "effect/http-api"
 import { failUnavailable } from "#src/platform/http.ts"
 import { AuthRepository } from "./repository.ts"
 import { hashSessionToken } from "./session-token.ts"

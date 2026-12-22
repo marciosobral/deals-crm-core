@@ -9,7 +9,7 @@ import {
   type User,
 } from "@crm/contract"
 import { Context, DateTime, Effect, Layer, Option, Schema } from "effect"
-import type { SqlError } from "effect/unstable/sql"
+import type { SqlError } from "effect/sql"
 import { businessTime } from "#src/platform/time.ts"
 import { type AnswerKind, type FinalReply, finalizeAnswer, isRefusal } from "./answer.ts"
 import { chatPrompt } from "./chat-prompt.ts"

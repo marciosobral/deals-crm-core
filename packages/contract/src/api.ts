@@ -1,4 +1,4 @@
-import { HttpApi } from "effect/unstable/httpapi"
+import { HttpApi } from "effect/http-api"
 import { AssistantGroup } from "./assistant.ts"
 import { AuthGroup } from "./auth.ts"
 import { DealsGroup } from "./deals.ts"

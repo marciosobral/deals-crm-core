@@ -10,7 +10,7 @@ import {
   type User,
 } from "@crm/contract"
 import { Effect, Option } from "effect"
-import { HttpApiBuilder, HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { Assistant } from "#src/assistant/service.ts"
 import { requirePermission } from "#src/auth/permissions.ts"
 import { activityScopeOf, dealScopeOf } from "#src/auth/scope.ts"

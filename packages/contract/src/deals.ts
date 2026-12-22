@@ -1,5 +1,5 @@
 import { Schema } from "effect"
-import { HttpApiEndpoint, HttpApiError, HttpApiGroup, HttpApiSchema } from "effect/unstable/httpapi"
+import { HttpApiEndpoint, HttpApiError, HttpApiGroup, HttpApiSchema } from "effect/http-api"
 import { AssistantRateLimited, AssistantUnavailable } from "./assistant.ts"
 import { Authorization } from "./auth.ts"
 import { CalendarDate } from "./dates.ts"

@@ -1,5 +1,5 @@
 import { Layer } from "effect"
-import { Migrator } from "effect/unstable/sql"
+import { Migrator } from "effect/sql"
 import createUsers from "./0001_create_users.ts"
 import createSessions from "./0002_create_sessions.ts"
 import seedSellers from "./0003_seed_sellers.ts"
