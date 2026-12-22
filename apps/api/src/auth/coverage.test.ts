@@ -1,4 +1,4 @@
-import { Authorization, CrmApi } from "@crm/contract"
+import { Authorization, CrmApi } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { HttpApi } from "effect/http-api"
 

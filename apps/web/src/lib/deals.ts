@@ -1,4 +1,4 @@
-import { type DealActivity, DealFilters, ListDealsQuery } from "@crm/contract"
+import { type DealActivity, DealFilters, ListDealsQuery } from "@deals-crm-core/contract"
 import { type QueryClient, queryOptions } from "@tanstack/react-query"
 import { Option, Schema } from "effect"
 import { HttpApiError } from "effect/http-api"

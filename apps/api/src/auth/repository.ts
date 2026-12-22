@@ -1,4 +1,4 @@
-import { Role, rolePermissions, User } from "@crm/contract"
+import { Role, rolePermissions, User } from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option, Schema } from "effect"
 import { SqlClient, type SqlError, SqlSchema } from "effect/sql"
 import { dieOnSchemaError } from "#src/platform/sql.ts"

@@ -8,7 +8,7 @@ import {
   type DataToolName,
   isDataTool,
   ListLeadsQuery,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { queryOptions } from "@tanstack/react-query"
 import type { useNavigate } from "@tanstack/react-router"
 import { Option, Schema } from "effect"

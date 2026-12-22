@@ -1,4 +1,4 @@
-import { CrmApi } from "@crm/contract"
+import { CrmApi } from "@deals-crm-core/contract"
 import { Effect } from "effect"
 import { FetchHttpClient } from "effect/http"
 import { HttpApiClient, HttpApiError } from "effect/http-api"

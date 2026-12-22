@@ -1,4 +1,4 @@
-import type { CloseDealPayload, Deal } from "@crm/contract"
+import type { CloseDealPayload, Deal } from "@deals-crm-core/contract"
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 import { runApi } from "./api-client.ts"
 import { invalidateDealQueries } from "./deals.ts"

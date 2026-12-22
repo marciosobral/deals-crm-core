@@ -9,7 +9,7 @@ import {
   OpenDealStatus,
   truncate,
   valueRangePhrase,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { formatBrlShort, formatDayMonth } from "./format.ts"
 import { screenLabels } from "./guide.ts"
 

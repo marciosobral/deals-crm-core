@@ -1,4 +1,8 @@
-import { AssistantLink, type AssistantMessage, AssistantMessageRole } from "@crm/contract"
+import {
+  AssistantLink,
+  type AssistantMessage,
+  AssistantMessageRole,
+} from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option, Schema } from "effect"
 import { SqlClient, type SqlError, SqlSchema } from "effect/sql"
 import { dieOnMissingRow, dieOnSchemaError } from "#src/platform/sql.ts"

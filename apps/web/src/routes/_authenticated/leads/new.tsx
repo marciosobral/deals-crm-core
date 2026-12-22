@@ -1,4 +1,9 @@
-import { CreateLeadPayload, hasPermission, InvalidLeadSeller, LeadSource } from "@crm/contract"
+import {
+  CreateLeadPayload,
+  hasPermission,
+  InvalidLeadSeller,
+  LeadSource,
+} from "@deals-crm-core/contract"
 import { useMutation, useQueryClient, useSuspenseQuery } from "@tanstack/react-query"
 import { createFileRoute } from "@tanstack/react-router"
 import { Result, Schema } from "effect"

@@ -1,4 +1,4 @@
-import { TooManyLoginAttempts } from "@crm/contract"
+import { TooManyLoginAttempts } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Schema } from "effect"
 import { TestClock } from "effect/testing"

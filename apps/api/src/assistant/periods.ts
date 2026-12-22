@@ -1,4 +1,4 @@
-import { CalendarDate, toUtcMidnight } from "@crm/contract"
+import { CalendarDate, toUtcMidnight } from "@deals-crm-core/contract"
 import { Schema } from "effect"
 
 export const Period = Schema.Struct({

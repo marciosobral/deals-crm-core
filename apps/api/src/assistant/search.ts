@@ -1,4 +1,4 @@
-import { DealFilters, DealStatus, ListLeadsQuery, type Seller } from "@crm/contract"
+import { DealFilters, DealStatus, ListLeadsQuery, type Seller } from "@deals-crm-core/contract"
 import { Effect, Option, Schema } from "effect"
 import { dieOnSchemaError } from "#src/platform/sql.ts"
 import { type DateRange, Period, resolvePeriod } from "./periods.ts"

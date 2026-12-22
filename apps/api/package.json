@@ -1,5 +1,5 @@
 {
-  "name": "@crm/api",
+  "name": "@deals-crm-core/api",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -14,7 +14,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@crm/contract": "workspace:*",
+    "@deals-crm-core/contract": "workspace:*",
     "@effect/ai-openai": "catalog:",
     "@effect/platform-node": "catalog:",
     "@effect/sql-pg": "catalog:",

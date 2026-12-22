@@ -1,5 +1,10 @@
 import { dropTargetForElements } from "@atlaskit/pragmatic-drag-and-drop/element/adapter"
-import { type Deal, type DealStatus, dealStatusLabels, OpenDealStatus } from "@crm/contract"
+import {
+  type Deal,
+  type DealStatus,
+  dealStatusLabels,
+  OpenDealStatus,
+} from "@deals-crm-core/contract"
 import { Schema } from "effect"
 import { useEffect, useRef, useState } from "react"
 import { cn } from "#src/lib/cn.ts"

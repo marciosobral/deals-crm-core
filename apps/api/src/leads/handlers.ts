@@ -1,4 +1,4 @@
-import { CrmApi, CurrentUser, hasPermission, InvalidLeadSeller } from "@crm/contract"
+import { CrmApi, CurrentUser, hasPermission, InvalidLeadSeller } from "@deals-crm-core/contract"
 import { Effect } from "effect"
 import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { requirePermission } from "#src/auth/permissions.ts"

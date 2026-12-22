@@ -1,4 +1,4 @@
-import { CrmApi, HealthStatus } from "@crm/contract"
+import { CrmApi, HealthStatus } from "@deals-crm-core/contract"
 import { Effect } from "effect"
 import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { SqlClient } from "effect/sql"

@@ -1,4 +1,4 @@
-import { formatCents } from "@crm/contract"
+import { formatCents } from "@deals-crm-core/contract"
 import { centsFromInput } from "#src/lib/format.ts"
 import { TextField, type TextFieldProps } from "./text-field.tsx"
 

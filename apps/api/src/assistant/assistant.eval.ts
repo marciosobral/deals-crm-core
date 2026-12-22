@@ -5,7 +5,7 @@ import {
   type DealStatus,
   isDataTool,
   OpenDealStatus,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { NodeRuntime } from "@effect/platform-node"
 import { Console, DateTime, Effect, Layer, Option, Schema } from "effect"
 import type { SqlClient } from "effect/sql"

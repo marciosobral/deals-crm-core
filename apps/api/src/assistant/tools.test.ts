@@ -1,4 +1,4 @@
-import { rolePermissions, User } from "@crm/contract"
+import { rolePermissions, User } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Schema } from "effect"
 import { TestClock } from "effect/testing"

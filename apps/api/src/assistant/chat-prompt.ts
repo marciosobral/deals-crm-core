@@ -1,4 +1,4 @@
-import { dealStatusLabels, roleLabels, type User, weekdayOf } from "@crm/contract"
+import { dealStatusLabels, roleLabels, type User, weekdayOf } from "@deals-crm-core/contract"
 import { DateTime } from "effect"
 import type { Prompt } from "effect/ai"
 import type { ContextMessage } from "./conversations.ts"

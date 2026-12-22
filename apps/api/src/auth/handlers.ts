@@ -4,7 +4,7 @@ import {
   InvalidCredentials,
   sessionCookie,
   TooManyLoginAttempts,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Effect, Option, Redacted, Result } from "effect"
 import { HttpEffect, HttpServerRequest, HttpServerResponse } from "effect/http"
 import { HttpApiBuilder, HttpApiError } from "effect/http-api"

@@ -2,7 +2,7 @@ import {
   AssistantConversation,
   AssistantConversationSummary,
   type AssistantLink,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Layer, Option, Schema } from "effect"
 import { SqlClient } from "effect/sql"

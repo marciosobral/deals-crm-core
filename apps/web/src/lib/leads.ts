@@ -1,4 +1,4 @@
-import { type DealStatus, hasPermission, type Permission } from "@crm/contract"
+import { type DealStatus, hasPermission, type Permission } from "@deals-crm-core/contract"
 import { type QueryClient, queryOptions } from "@tanstack/react-query"
 import { runApi } from "./api-client.ts"
 import { meQueryOptions } from "./auth.ts"

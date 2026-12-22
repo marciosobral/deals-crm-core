@@ -1,4 +1,4 @@
-import { CurrentUser, User } from "@crm/contract"
+import { CurrentUser, User } from "@deals-crm-core/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect } from "effect"
 import { HttpApiError } from "effect/http-api"

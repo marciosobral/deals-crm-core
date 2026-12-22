@@ -1,5 +1,5 @@
 import { createServer } from "node:http"
-import { businessTimeZone, CrmApi } from "@crm/contract"
+import { businessTimeZone, CrmApi } from "@deals-crm-core/contract"
 import { NodeHttpServer } from "@effect/platform-node"
 import { ByteSize, DateTime, Effect, Layer } from "effect"
 import { HttpEffect, HttpRouter, HttpServerRequest, HttpServerResponse } from "effect/http"

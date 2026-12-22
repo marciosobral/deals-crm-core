@@ -10,7 +10,7 @@ import {
   type Seller,
   type User,
   valueRangePhrase,
-} from "@crm/contract"
+} from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Option } from "effect"
 import type { SqlError } from "effect/sql"
 import { dealScopeOf } from "#src/auth/scope.ts"

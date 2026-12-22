@@ -1,4 +1,4 @@
-import { commentMaxLength } from "@crm/contract"
+import { commentMaxLength } from "@deals-crm-core/contract"
 import { ArrowRight, ArrowUpRight } from "lucide-react"
 import { type KeyboardEvent, useId, useState } from "react"
 import { cn } from "#src/lib/cn.ts"

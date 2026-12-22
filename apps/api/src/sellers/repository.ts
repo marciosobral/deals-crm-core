@@ -1,4 +1,4 @@
-import { Seller } from "@crm/contract"
+import { Seller } from "@deals-crm-core/contract"
 import { Context, Effect, Layer, Schema } from "effect"
 import { SqlClient, type SqlError, SqlSchema } from "effect/sql"
 import { dieOnMissingRow, dieOnSchemaError } from "#src/platform/sql.ts"
