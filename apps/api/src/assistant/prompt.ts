@@ -1,6 +1,6 @@
 import { type Deal, type DealActivity, dealStatusLabels, describeDealActivity } from "@crm/contract"
 import { DateTime } from "effect"
-import type { Prompt } from "effect/unstable/ai"
+import type { Prompt } from "effect/ai"
 import { formatBrl, formatMinute } from "./format.ts"
 
 const maxActivities = 20

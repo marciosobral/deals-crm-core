@@ -6,8 +6,8 @@ import {
   TooManyLoginAttempts,
 } from "@crm/contract"
 import { Effect, Option, Redacted, Result } from "effect"
-import { HttpEffect, HttpServerRequest, HttpServerResponse } from "effect/unstable/http"
-import { HttpApiBuilder, HttpApiError } from "effect/unstable/httpapi"
+import { HttpEffect, HttpServerRequest, HttpServerResponse } from "effect/http"
+import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { failUnavailable } from "#src/platform/http.ts"
 import { clientIpOf } from "./client-ip.ts"
 import { LoginAttempts } from "./login-attempts.ts"

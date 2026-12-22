@@ -1,7 +1,7 @@
 import { Role } from "@crm/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect, Redacted, Schema } from "effect"
-import { SqlClient } from "effect/unstable/sql"
+import { SqlClient } from "effect/sql"
 import { verifyPassword } from "#src/auth/password.ts"
 import { demoPassword, seededEmails, TestDatabase } from "#src/testing/database.ts"
 import { backfillDealEvents } from "./0008_create_deal_activity.ts"

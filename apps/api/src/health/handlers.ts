@@ -1,7 +1,7 @@
 import { CrmApi, HealthStatus } from "@crm/contract"
 import { Effect } from "effect"
-import { HttpApiBuilder, HttpApiError } from "effect/unstable/httpapi"
-import { SqlClient } from "effect/unstable/sql"
+import { HttpApiBuilder, HttpApiError } from "effect/http-api"
+import { SqlClient } from "effect/sql"
 
 export const HealthLive = HttpApiBuilder.group(CrmApi, "health", (handlers) =>
   Effect.gen(function* () {

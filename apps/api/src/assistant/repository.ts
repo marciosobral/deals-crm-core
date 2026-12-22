@@ -1,5 +1,5 @@
 import { Context, Effect, Layer, Schema } from "effect"
-import { SqlClient, type SqlError, SqlSchema } from "effect/unstable/sql"
+import { SqlClient, type SqlError, SqlSchema } from "effect/sql"
 import { dieOnSchemaError } from "#src/platform/sql.ts"
 import { AiFeature } from "./features.ts"
 

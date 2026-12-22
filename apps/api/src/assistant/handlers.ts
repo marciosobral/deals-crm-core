@@ -1,6 +1,6 @@
 import { CrmApi } from "@crm/contract"
 import { Effect, Option } from "effect"
-import { HttpApiBuilder, HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiBuilder, HttpApiError } from "effect/http-api"
 import { requirePermission } from "#src/auth/permissions.ts"
 import { failUnavailable } from "#src/platform/http.ts"
 import { AssistantChat } from "./chat.ts"

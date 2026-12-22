@@ -1,6 +1,6 @@
 import { CurrentUser, hasPermission, type Permission } from "@crm/contract"
 import { Effect } from "effect"
-import { HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiError } from "effect/http-api"
 
 export const requirePermission = (permission: Permission) =>
   Effect.gen(function* () {

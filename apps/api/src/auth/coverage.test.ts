@@ -1,6 +1,6 @@
 import { Authorization, CrmApi } from "@crm/contract"
 import { expect, it } from "@effect/vitest"
-import { HttpApi } from "effect/unstable/httpapi"
+import { HttpApi } from "effect/http-api"
 
 const publicEndpoints = ["health.live", "health.ready", "auth.login"]
 

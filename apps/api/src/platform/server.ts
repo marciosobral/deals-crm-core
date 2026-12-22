@@ -2,14 +2,8 @@ import { createServer } from "node:http"
 import { businessTimeZone, CrmApi } from "@crm/contract"
 import { NodeHttpServer } from "@effect/platform-node"
 import { ByteSize, DateTime, Effect, Layer } from "effect"
-import {
-  HttpEffect,
-  type HttpMethod,
-  HttpRouter,
-  HttpServerRequest,
-  HttpServerResponse,
-} from "effect/unstable/http"
-import { HttpApiBuilder } from "effect/unstable/httpapi"
+import { HttpEffect, HttpRouter, HttpServerRequest, HttpServerResponse } from "effect/http"
+import { HttpApiBuilder } from "effect/http-api"
 import { AssistantApiLive } from "#src/assistant/handlers.ts"
 import { AssistantProviderLive } from "#src/assistant/provider.ts"
 import { AssistantServicesLive } from "#src/assistant/services.ts"
@@ -64,12 +58,7 @@ const SecurityHeaders = HttpRouter.middleware(
 
 // SameSite=Lax does not separate sibling subdomains, so unsafe requests carrying a foreign
 // Origin are refused. Requests without Origin come from non-browser clients and pass.
-const unsafeMethods: ReadonlySet<HttpMethod.HttpMethod> = new Set([
-  "POST",
-  "PUT",
-  "PATCH",
-  "DELETE",
-])
+const unsafeMethods: ReadonlySet<string> = new Set(["POST", "PUT", "PATCH", "DELETE"])
 
 const CrossOriginGuard = HttpRouter.middleware(
   Effect.gen(function* () {

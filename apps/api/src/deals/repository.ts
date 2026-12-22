@@ -11,7 +11,7 @@ import {
   Seller,
 } from "@crm/contract"
 import { Context, DateTime, Effect, Layer, Option, Schema } from "effect"
-import { SqlClient, type SqlError, SqlSchema, type Statement } from "effect/unstable/sql"
+import { SqlClient, type SqlError, SqlSchema, type Statement } from "effect/sql"
 import { dieOnMissingRow, dieOnSchemaError, escapeLikePattern } from "#src/platform/sql.ts"
 
 const DealRequest = Schema.Struct({ filters: DealFilters, today: CalendarDate })

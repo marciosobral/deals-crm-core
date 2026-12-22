@@ -7,7 +7,7 @@ import {
   type User,
 } from "@crm/contract"
 import { DateTime, Effect, Option } from "effect"
-import type { SqlError } from "effect/unstable/sql"
+import type { SqlError } from "effect/sql"
 import { formatBrl, formatMinute } from "#src/assistant/format.ts"
 import type { LinkCollector } from "#src/assistant/links.ts"
 import {

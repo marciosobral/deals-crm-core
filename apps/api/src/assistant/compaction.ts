@@ -1,6 +1,6 @@
 import type { AssistantMessage } from "@crm/contract"
 import { Context, Effect, Layer, Option, Predicate, Schema } from "effect"
-import type { Prompt } from "effect/unstable/ai"
+import type { Prompt } from "effect/ai"
 import { ConversationsRepository } from "./conversations.ts"
 import { Assistant } from "./service.ts"
 

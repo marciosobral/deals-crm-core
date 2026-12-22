@@ -1,7 +1,7 @@
 import { type AssistantLink, hasPermission } from "@crm/contract"
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query"
 import { useNavigate, useRouterState } from "@tanstack/react-router"
-import { HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiError } from "effect/http-api"
 import { History, Sparkles, SquarePen, X } from "lucide-react"
 import { type KeyboardEvent, useEffect, useRef, useState } from "react"
 import { Button } from "#src/components/ui/button.tsx"

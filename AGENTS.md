@@ -4,7 +4,7 @@ Guidance for AI agents working in this repository. See `README.md` for setup and
 
 ## Project
 
-CRM monorepo, TypeScript end to end, built on Effect v4 (RC).
+CRM monorepo, TypeScript end to end, built on Effect v4.
 
 ```
 apps/api/            Effect HTTP server (Node runs .ts directly, no build step)
@@ -16,15 +16,15 @@ packages/contract/   HttpApi contract + shared Schemas (source of truth for the 
 
 ## Commands
 
-| Task | Command |
-|---|---|
-| Install | `pnpm install` |
-| Dev (API + web) | `pnpm dev` |
-| Lint / fix | `pnpm lint` / `pnpm lint:fix` |
-| Typecheck | `pnpm typecheck` |
-| Test | `pnpm test` |
-| End-to-end test | `pnpm test:e2e` |
-| Build | `pnpm build` |
+| Task            | Command                       |
+| --------------- | ----------------------------- |
+| Install         | `pnpm install`                |
+| Dev (API + web) | `pnpm dev`                    |
+| Lint / fix      | `pnpm lint` / `pnpm lint:fix` |
+| Typecheck       | `pnpm typecheck`              |
+| Test            | `pnpm test`                   |
+| End-to-end test | `pnpm test:e2e`               |
+| Build           | `pnpm build`                  |
 
 Before calling work done, run lint, typecheck, test, build and test:e2e. All must pass.
 
@@ -71,7 +71,7 @@ Never comment what the code already says. Comments are always in English.
 - **SQL**: use the `sql` template from `SqlClient`; one statement per call (multi-statement strings fail).
   - Queries live in the feature's repository service (`src/<feature>/repository.ts`, e.g. `AuthRepository`); handlers and middleware never write SQL. Migrations are the exception.
   - Build each query with `SqlSchema` (`findAll`, `findOneOption`, `void`) and `Request`/`Result` schemas so rows are decoded, never `sql<Row>`, which only asserts the row type. Tests that read rows decode them with `Schema` too.
-- **Imports** come from `effect/unstable/*` in this RC. All Effect packages share one version via the pnpm catalog (`pnpm-workspace.yaml`); never pin them individually.
+- **Imports** come from the module subpaths (`effect/sql`, `effect/http-api`), never `effect/unstable/*`. All Effect packages share one version via the pnpm catalog (`pnpm-workspace.yaml`); never pin them individually.
 
 ### Errors
 

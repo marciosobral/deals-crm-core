@@ -1,7 +1,7 @@
 import { OpenAiClient, OpenAiLanguageModel } from "@effect/ai-openai"
 import { NodeHttpClient } from "@effect/platform-node"
 import { Effect, Layer, Option, Stream } from "effect"
-import { AiError, LanguageModel } from "effect/unstable/ai"
+import { AiError, LanguageModel } from "effect/ai"
 import { AssistantConfig } from "#src/platform/config.ts"
 
 const missingKey = AiError.make({

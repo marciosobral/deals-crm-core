@@ -1,7 +1,7 @@
 import { CurrentUser, User } from "@crm/contract"
 import { expect, it } from "@effect/vitest"
 import { Effect } from "effect"
-import { HttpApiError } from "effect/unstable/httpapi"
+import { HttpApiError } from "effect/http-api"
 import { requirePermission } from "./permissions.ts"
 
 const seller = new User({

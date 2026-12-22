@@ -9,7 +9,7 @@ import {
   User,
 } from "@crm/contract"
 import { DateTime, Effect, Layer, Schema } from "effect"
-import { SqlClient } from "effect/unstable/sql"
+import { SqlClient } from "effect/sql"
 import { DealsRepositoryLive } from "#src/deals/repository.ts"
 import { LeadsRepositoryLive } from "#src/leads/repository.ts"
 import { SellersRepositoryLive } from "#src/sellers/repository.ts"

@@ -1,6 +1,6 @@
 import { AssistantScreen, type AssistantToolName, DealStatus } from "@crm/contract"
 import { Schema } from "effect"
-import { Tool, Toolkit } from "effect/unstable/ai"
+import { Tool, Toolkit } from "effect/ai"
 import { ChatAnswer } from "#src/assistant/answer.ts"
 import { Period } from "#src/assistant/periods.ts"
 import {

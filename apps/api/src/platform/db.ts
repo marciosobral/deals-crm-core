@@ -1,6 +1,6 @@
 import { PgClient } from "@effect/sql-pg"
 import { Config, Effect, Layer, Option } from "effect"
-import { SqlClient, type SqlError } from "effect/unstable/sql"
+import { SqlClient, type SqlError } from "effect/sql"
 import { DatabaseConfig } from "./config.ts"
 import { MigrationsLive } from "./migrations/index.ts"
 
@@ -13,7 +13,7 @@ export const PgliteUtcSession = Layer.effectDiscard(
 )
 
 export const SqlLive: Layer.Layer<SqlClient.SqlClient, SqlError.SqlError | Config.ConfigError> =
-  Layer.unwrap(
+  Layer.unwrap<SqlClient.SqlClient, SqlError.SqlError, never, Config.ConfigError, never>(
     Effect.gen(function* () {
       const { usePglite, pgliteDataDir } = yield* DatabaseConfig
       if (usePglite) {

@@ -1,7 +1,7 @@
 import { CrmApi } from "@crm/contract"
 import { Effect } from "effect"
-import { FetchHttpClient } from "effect/unstable/http"
-import { HttpApiClient, HttpApiError } from "effect/unstable/httpapi"
+import { FetchHttpClient } from "effect/http"
+import { HttpApiClient, HttpApiError } from "effect/http-api"
 
 const baseUrl = import.meta.env.VITE_API_URL
 if (!baseUrl) throw new Error("VITE_API_URL is not set")
