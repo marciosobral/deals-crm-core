@@ -9,7 +9,7 @@ catalog:
   "@effect/sql-pglite": 4.2.1
   "@effect/vitest": 4.2.1
   "@effect/ai-openai": 4.2.1
-  typescript: 7.0.2
+  typescript: 7.1.2
 
 overrides:
   "undici@<7.29.1": "^7.29.1"
